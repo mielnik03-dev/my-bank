@@ -1,0 +1,9 @@
+{
+  "name": "MyBank",
+  "short_name": "MyBank",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#101312",
+  "theme_color": "#101312",
+  "description": "Private Financial Management"
+}
